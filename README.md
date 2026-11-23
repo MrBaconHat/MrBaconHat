@@ -6,11 +6,9 @@ I enjoy experimenting with FastAPI, discord.py, and sometimes integrated applica
 
 ---
 
-<h3 align="center">🛠️ My Expertise</h3>
+### 🛠️ My Expertise
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,discord,sqlite,fastapi" />
-</p>
+![My Skills](https://skillicons.dev/icons?i=python,discord,sqlite,fastapi&theme=dark&perline=4)
 
 ---
 
