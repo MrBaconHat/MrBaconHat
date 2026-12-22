@@ -8,7 +8,7 @@ I enjoy experimenting with FastAPI, discord.py, and sometimes integrated applica
 
 ### 🛠️ My Expertise
 
-![My Skills](https://skillicons.dev/icons?i=python,discord,sqlite,fastapi&theme=dark&perline=4)
+![My Skills](https://skillicons.dev/icons?i=python,discord,fastapi&theme=dark&perline=4)
 
 ---
 
