@@ -26,12 +26,10 @@ My goal is to make it scalable, configurable, and reliable.
 
 📊 GitHub Stats
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=MrBaconHat&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrBaconHat&layout=compact&theme=transparent&hide_border=true" /></div>---
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=MrBaconHat&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrBaconHat&layout=compact&theme=transparent&hide_border=true" /></div>
+
+---
 
 🐍 Contributions
 
-<div align="center"><img src="https://raw.githubusercontent.com/MrBaconHat/MrBaconHat/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" /></div>---
-
-<div align="center">
-  <sub>Just building things and learning along the way.</sub>
-</div>
+<div align="center"><img src="https://raw.githubusercontent.com/MrBaconHat/MrBaconHat/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" /></div>
