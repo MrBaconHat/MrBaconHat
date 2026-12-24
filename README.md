@@ -10,7 +10,9 @@ I enjoy experimenting with FastAPI, discord.py, and sometimes integrated applica
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,discord&theme=dark" />
-</p>---
+</p>
+
+---
 
 🚀 Currently Working On
 
