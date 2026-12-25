@@ -1,8 +1,10 @@
-<!-- Header --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:334155&height=180&section=header&text=MrHat&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Discord%20Bot%20Developer&descAlignY=60&descSize=15" width="100%" /></div><!-- Introduction -->Hey, I'm MrHat 👋
+<!-- Header --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:334155&height=180&section=header&text=Mr_Hat&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer&descAlignY=60&descSize=15" width="100%" /></div><!-- Introduction -->
 
-Self-taught Python developer building tools and Discord bots! I'm always doing random side-quests.
+Hey, I'm MrHat 👋
 
-I enjoy experimenting with FastAPI, discord.py, and sometimes integrated applications that communicate with each other.
+Self-taught Python developer who loves building tools and Discord bots! I'm always doing random side-quests.
+
+I enjoy experimenting with FastAPI and discord.py
 
 ---
 
